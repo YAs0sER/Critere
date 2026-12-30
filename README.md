@@ -1,5 +1,4 @@
 # Critère — tri de CV anonyme
-
 Critère classe des CV par rapport à une offre d'emploi, **sans tenir compte du nom, de l'âge, du genre ou de la photo**. Le score repose uniquement sur les compétences requises, les compétences souhaitées, le diplôme et l'expérience.
 
 L'application fonctionne sur votre ordinateur, en français ou en anglais (bouton **FR / EN**). Les fichiers ne sont envoyés à aucun serveur externe.
