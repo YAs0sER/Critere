@@ -1,0 +1,16 @@
+# Personal data (CVs, job offers, audit log): never commit
+data/
+reports/
+id_mapping.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# System and editors
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
